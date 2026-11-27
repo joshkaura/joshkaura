@@ -23,4 +23,4 @@ I joined in January 2026 and lead the computer vision: finding the ball and four
 - [Penalised-Regression](https://github.com/joshkaura/Penalised-Regression): my Durham dissertation on ridge and lasso. Re-running it two years later, I found a bug in my own results, so it now has an errata.
 - [Flow_Navigation_RL](https://github.com/joshkaura/Flow_Navigation_RL): my RL agents lost to a policy that picks moves at random. Working out why turned out to be more interesting than the agents.
 
-I like hard problems and I take on contract work. The easiest way to reach me is [LinkedIn](https://www.linkedin.com/in/josh-kaura-21716a1a5/).
+I like hard problems and I take on contract work. More on [my site](https://joshkaura.github.io), and the easiest way to reach me is [LinkedIn](https://www.linkedin.com/in/josh-kaura-21716a1a5/).
