@@ -1,6 +1,6 @@
-Most of what I build is about getting software to understand the physical world: a padel ball off the back glass, a weld seam on polished steel, a golfer's hands at the top of the swing. Then I like turning it into something people actually use.
+I'm an AI product engineer in London. I build machine learning and computer vision systems, and the products around them, from first prototype to production. I studied maths at Durham.
 
-At the moment I'm an AI product engineer at 01Health, building 3D and multimodal AI for a healthtech startup, and a founding engineer at [Vibra](https://www.vibrapadel.shop), where I lead the computer vision. Before that I wrote laser-vision software for welding robots at Cyber-Weld and Oxford Sensors. While I was still at school I spent a summer debugging simulation code at Mercedes-AMG F1. I studied maths at Durham.
+Right now I'm at 01Health, working on 3D and multimodal AI products, and I'm a founding engineer at [Vibra](https://www.vibrapadel.shop), where I lead the computer vision. Before that I built computer vision and laser-vision software for welding robots at Cyber-Weld and Oxford Sensors.
 
 ### Vibra
 
@@ -15,12 +15,13 @@ Prop your phone against the glass, play your match, and Vibra turns it into high
 
 I joined in January 2026 and lead the computer vision: finding the ball and four players in footage from a phone wedged in the corner of the court, mapping them onto the court, and breaking down serves (that's the clip on the right).
 
-### Some things I've built
+### Projects
 
-- [Robotics-Research](https://github.com/joshkaura/Robotics-Research): calibrating a laser scanner to a welding robot to about half a millimetre, from real scans of shiny metal that bounces the laser everywhere. Start here.
-- [AI-Tennis-Analysis](https://github.com/joshkaura/AI-Tennis-Analysis): started from a popular tracking tutorial, then I swapped its court mapping for a homography. The error on the court lines dropped from 1.8 m to 3.5 cm.
-- [AI-Golf-Swing-Analysis](https://github.com/joshkaura/AI-Golf-Swing-Analysis): finds the phases of a golf swing from one phone video. On the sample clip it puts impact on the first frame after the club meets the ball.
+- [Robotics-Research](https://github.com/joshkaura/Robotics-Research): calibrating a laser scanner to a welding robot, using real scans of shiny metal. Includes a [write-up of the maths](https://github.com/joshkaura/Robotics-Research/blob/main/docs/calibration.md), and of a rotation bug in my first version that I found and fixed.
+- [AI-Golf-Swing-Analysis](https://github.com/joshkaura/AI-Golf-Swing-Analysis): four rules on top of a pose model, benchmarked on GolfDB. It finds the top of the swing in 84% of 149 test swings, against 70% for the published SwingNet model, which still wins on impact.
+- [Flow_Navigation_RL](https://github.com/joshkaura/Flow_Navigation_RL): agents finding their way through app-like screens. A simple heuristic that remembers what it has tried (75%) did better than random (64%), my PPO agents, Stable-Baselines3's and a local LLM.
+- [AI-Tennis-Analysis](https://github.com/joshkaura/AI-Tennis-Analysis): started from a popular tutorial, rebuilt on public models. Ball speed, distance covered and heatmaps in real court coordinates.
+- [Space-Debris](https://github.com/joshkaura/Space-Debris): 2,681 real debris fragments from live CelesTrak data, and my own RK4 integrator checked against SGP4.
 - [Penalised-Regression](https://github.com/joshkaura/Penalised-Regression): my Durham dissertation on ridge and lasso. Re-running it two years later, I found a bug in my own results, so it now has an errata.
-- [Flow_Navigation_RL](https://github.com/joshkaura/Flow_Navigation_RL): my RL agents lost to a policy that picks moves at random. Working out why turned out to be more interesting than the agents.
 
-I like hard problems and I take on contract work. More on [my site](https://joshkaura.github.io), and the easiest way to reach me is [LinkedIn](https://www.linkedin.com/in/josh-kaura-21716a1a5/).
+I also take on contract work. More on [my site](https://joshkaura.github.io), and the easiest way to reach me is [LinkedIn](https://www.linkedin.com/in/josh-kaura-21716a1a5/).
