@@ -1,6 +1,10 @@
-I'm an AI product engineer in London. I build machine learning and computer vision systems, and the products around them, from first prototype to production. I studied maths at Durham.
+I'm Josh, an AI product engineer in London. I take ideas from a rough model to something people use, and most of what I've built has had to cope with messy real-world data, like a padel match filmed on a phone or laser scans of shiny steel.
 
-Right now I'm at 01Health, working on 3D and multimodal AI products, and I'm a founding engineer at [Vibra](https://www.vibrapadel.shop), where I lead the computer vision. Before that I built computer vision and laser-vision software for welding robots at Cyber-Weld and Oxford Sensors.
+### Now
+
+- AI product engineer at 01Health, a healthtech startup. I build 3D and multimodal AI products from first prototype to production, and help hire the engineering team.
+- Founding engineer at [Vibra](https://www.vibrapadel.shop), a padel app that turns your matches into highlights. I lead the computer vision.
+- I also take on contract work.
 
 ### Vibra
 
@@ -11,17 +15,30 @@ Right now I'm at 01Health, working on 3D and multimodal AI products, and I'm a f
   <img src="assets/vibra/serve.gif" width="24%" alt="Serve analysis: pose and ball tracked through a padel serve">
 </p>
 
-Prop your phone against the glass, play your match, and Vibra turns it into highlights, stats and side-by-side comparisons with a coach's shots. Raise both arms in a Y after a good point and it clips that one too. It's live on the [App Store](https://apps.apple.com/gb/app/vibra-padel/id6758625553), and you can see what players make with it on [Instagram](https://www.instagram.com/vibrapadeluk/) and [TikTok](https://www.tiktok.com/@vibrapadeluk4).
-
-I joined in January 2026 and lead the computer vision: finding the ball and four players in footage from a phone wedged in the corner of the court, mapping them onto the court, and breaking down serves (that's the clip on the right).
+Prop your phone against the glass, play, and Vibra cuts your match into highlights and stats you can compare with a coach's. Raise both arms in a Y after a good point and it clips that one too. It's live on the [App Store](https://apps.apple.com/gb/app/vibra-padel/id6758625553), and players post what they make on [Instagram](https://www.instagram.com/vibrapadeluk/) and [TikTok](https://www.tiktok.com/@vibrapadeluk4). My side is the vision pipeline: finding the ball and four players in footage from a phone wedged in the corner of the court, mapping them onto the court, and breaking down serves (that's the clip on the right).
 
 ### Projects
 
-- [Robotics-Research](https://github.com/joshkaura/Robotics-Research): calibrating a laser scanner to a welding robot, using real scans of shiny metal. Includes a [write-up of the maths](https://github.com/joshkaura/Robotics-Research/blob/main/docs/calibration.md), and of a rotation bug in my first version that I found and fixed.
-- [AI-Golf-Swing-Analysis](https://github.com/joshkaura/AI-Golf-Swing-Analysis): four rules on top of a pose model, benchmarked on GolfDB. It finds the top of the swing in 84% of 149 test swings, against 70% for the published SwingNet model, which still wins on impact.
-- [Flow_Navigation_RL](https://github.com/joshkaura/Flow_Navigation_RL): agents finding their way through app-like screens. A simple heuristic that remembers what it has tried (75%) did better than random (64%), my PPO agents, Stable-Baselines3's and a local LLM.
-- [AI-Tennis-Analysis](https://github.com/joshkaura/AI-Tennis-Analysis): started from a popular tutorial, rebuilt on public models. Ball speed, distance covered and heatmaps in real court coordinates.
-- [Space-Debris](https://github.com/joshkaura/Space-Debris): 2,681 real debris fragments from live CelesTrak data, and my own RK4 integrator checked against SGP4.
-- [Penalised-Regression](https://github.com/joshkaura/Penalised-Regression): my Durham dissertation on ridge and lasso. Re-running it two years later, I found a bug in my own results, so it now has an errata.
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/joshkaura/Robotics-Research"><img src="assets/projects/robotics.jpg" alt="Calibration error plots"></a><br><b><a href="https://github.com/joshkaura/Robotics-Research">Laser seam analysis for welding robots</a></b><br>Calibrates a laser scanner to a robot from real scans of shiny steel. I found a rotation bug in my first version that cost 14.7 mm with the torch pointing down, and <a href="https://github.com/joshkaura/Robotics-Research/blob/main/docs/calibration.md">wrote up the fix</a>.</td>
+<td width="50%" valign="top"><a href="https://github.com/joshkaura/AI-Golf-Swing-Analysis"><img src="assets/projects/golf.jpg" alt="Golf swing keyframes from setup to impact"></a><br><b><a href="https://github.com/joshkaura/AI-Golf-Swing-Analysis">Golf swing phases, benchmarked on GolfDB</a></b><br>Four rules on top of a pose model find the top of the swing in 84% of 149 test swings. The published SwingNet model gets 70%, though it still wins on impact.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/joshkaura/Flow_Navigation_RL"><img src="assets/projects/rl.jpg" alt="Success rates for each agent"></a><br><b><a href="https://github.com/joshkaura/Flow_Navigation_RL">Agents in app-like screens</a></b><br>A small heuristic that remembers what it has tried reaches the goal 75% of the time, ahead of random (64%), every PPO agent I trained or borrowed, and a local LLM.</td>
+<td width="50%" valign="top"><a href="https://github.com/joshkaura/AI-Tennis-Analysis"><img src="assets/projects/tennis.jpg" alt="Court-position heatmaps for both players"></a><br><b><a href="https://github.com/joshkaura/AI-Tennis-Analysis">Tennis analytics from broadcast video</a></b><br>Started from a popular tutorial and rebuilt on public models. Gives ball speed, distance covered and heatmaps in real court coordinates.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/joshkaura/Space-Debris"><img src="assets/projects/debris.jpg" alt="Debris fragments around Earth"></a><br><b><a href="https://github.com/joshkaura/Space-Debris">Space debris</a></b><br>2,681 real fragments from three breakups, propagated from live CelesTrak data, with my own RK4 integrator checked against SGP4.</td>
+<td width="50%" valign="top"><a href="https://github.com/joshkaura/Penalised-Regression"><img src="assets/projects/regression.jpg" alt="Test error against predictor correlation"></a><br><b><a href="https://github.com/joshkaura/Penalised-Regression">Penalised regression</a></b><br>My Durham dissertation on ridge and lasso. Re-running it two years later I found a bug in my own results, so it now has an errata.</td>
+</tr>
+</table>
 
-I also take on contract work. More on [my site](https://joshkaura.github.io), and the easiest way to reach me is [LinkedIn](https://www.linkedin.com/in/josh-kaura-21716a1a5/).
+### Before this
+
+- At Cyber-Weld I led a laser-vision product for welding robots that cut £5,000 off the cost of each system.
+- At Oxford Sensors I built computer vision and calibration software for robotic automation, working with clients in defence and renewable energy.
+- While still at school I spent a summer debugging simulation code at Mercedes-AMG F1.
+- I studied maths at Durham.
+
+[My site](https://joshkaura.github.io) · [LinkedIn](https://www.linkedin.com/in/josh-kaura-21716a1a5/)
